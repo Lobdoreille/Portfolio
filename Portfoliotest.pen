@@ -1,4 +1,11 @@
 {
   "version": "2.26",
-  "children": []
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1"
+    }
+  ],
+  "fileToken": "721d166a-283e-4039-8f53-09205385cdab"
 }
