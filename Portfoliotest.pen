@@ -4,7 +4,21 @@
     {
       "type": "page",
       "id": "page",
-      "name": "Page 1"
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "cNo1h",
+          "x": -278,
+          "y": -298,
+          "name": "Frame 1",
+          "clip": true,
+          "width": 1920,
+          "height": 1080,
+          "fill": "#FFFFFF",
+          "layout": "none"
+        }
+      ]
     }
   ],
   "fileToken": "721d166a-283e-4039-8f53-09205385cdab"
