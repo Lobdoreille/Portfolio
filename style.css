@@ -60,13 +60,23 @@ main { margin-top: 3rem; }
 .caption strong { font-weight: 400; display: block; }
 
 /* ---------- Projets ---------- */
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 362px));
-  gap: 4rem clamp(2rem, 8vw, 7rem);
-  padding: 0 clamp(0rem, 6vw, 8rem);
+/* Positions reprises de la frame 2 du .pen (canvas 1920 px) */
+body[data-page="projets"] { padding: 36px clamp(1rem, 3.75vw, 72px); }
+body[data-page="projets"] h1 { font-size: clamp(2rem, 3.65vw, 70px); }
+body[data-page="projets"] .page-header { column-gap: 49px; }
+body[data-page="projets"] .topnav { gap: 21px; }
+body[data-page="projets"] .topnav .btn {
+  display: flex; align-items: center; height: 47px; padding: 0 33px;
+  font-size: clamp(.8rem, 1.56vw, 30px);
 }
-.card { display: block; color: inherit; text-decoration: none; }
+.cards { display: flex; flex-wrap: wrap; margin-top: 95px; }
+.card { display: block; width: 300px; flex: none; color: inherit; text-decoration: none; margin-bottom: 0; }
+.card:nth-child(1) { margin-left: 2px; }
+.card:nth-child(2) { margin-left: 294px; }
+.card:nth-child(3) { margin-left: 277px; }
+.card:nth-child(4) { margin-left: 2px; margin-top: 87px; }
+.card:nth-child(5) { margin-left: 294px; margin-top: 87px; }
+.cards .caption { font-family: "Inter", sans-serif; font-size: clamp(1rem, 2.4vw, 46px); line-height: 1.2; height: 229px; margin-top: 29px; }
 .card .img { transition: transform .15s, outline-color .15s; outline: 3px solid transparent; }
 .card:hover .img, .card:focus-visible .img { transform: scale(1.03); outline-color: #fff; }
 
@@ -100,7 +110,8 @@ main { margin-top: 3rem; }
 .thumbs figure { width: min(100%, 362px); }
 
 @media (max-width: 800px) {
-  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards .card { margin: 0 0 2.5rem !important; width: min(100%, 300px); }
+  .cards .caption { height: auto; }
   .projet, .gal .r1, .gal .r2 { grid-template-columns: 1fr; }
   .about { flex-direction: column; }
 }
