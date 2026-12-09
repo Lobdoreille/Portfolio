@@ -15,8 +15,21 @@
           "clip": true,
           "width": 1920,
           "height": 1080,
-          "fill": "#FFFFFF",
-          "layout": "none"
+          "fill": "#19191cff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "KBnUG",
+              "x": 44.10169491525431,
+              "y": 62.06779661016952,
+              "fill": "#bfbfbfff",
+              "content": "RAPHAEL SEQUEIRA",
+              "fontFamily": "Limelight",
+              "fontSize": 126,
+              "fontWeight": "normal"
+            }
+          ]
         }
       ]
     }
