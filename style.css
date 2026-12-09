@@ -61,22 +61,29 @@ main { margin-top: 3rem; }
 
 /* ---------- Projets ---------- */
 /* Positions reprises de la frame 2 du .pen (canvas 1920 px) */
-body[data-page="projets"] { padding: 36px clamp(1rem, 3.75vw, 72px); }
-body[data-page="projets"] h1 { font-size: clamp(2rem, 3.65vw, 70px); }
-body[data-page="projets"] .page-header { column-gap: 49px; }
-body[data-page="projets"] .topnav { gap: 21px; }
-body[data-page="projets"] .topnav .btn {
-  display: flex; align-items: center; height: 47px; padding: 0 33px;
-  font-size: clamp(.8rem, 1.56vw, 30px);
+body[data-page="projets"] {
+  --u: calc(min(100vw, 1920px) / 1920);
+  padding: calc(36 * var(--u)) calc(72 * var(--u));
 }
-.cards { display: flex; flex-wrap: wrap; margin-top: 95px; }
-.card { display: block; width: 300px; flex: none; color: inherit; text-decoration: none; margin-bottom: 0; }
-.card:nth-child(1) { margin-left: 2px; }
-.card:nth-child(2) { margin-left: 294px; }
-.card:nth-child(3) { margin-left: 277px; }
-.card:nth-child(4) { margin-left: 2px; margin-top: 87px; }
-.card:nth-child(5) { margin-left: 294px; margin-top: 87px; }
-.cards .caption { font-family: "Inter", sans-serif; font-size: clamp(1rem, 2.4vw, 46px); line-height: 1.2; height: 229px; margin-top: 29px; }
+body[data-page="projets"] h1 { font-size: calc(70 * var(--u)); }
+body[data-page="projets"] .page-header { column-gap: calc(49 * var(--u)); }
+body[data-page="projets"] .topnav { gap: calc(21 * var(--u)); }
+body[data-page="projets"] .topnav .btn {
+  display: flex; align-items: center; height: calc(47 * var(--u)); padding: 0 calc(33 * var(--u));
+  font-size: calc(30 * var(--u));
+}
+body[data-page="projets"] main { margin-top: 0; }
+.cards { display: flex; flex-wrap: wrap; margin-top: calc(95 * var(--u)); }
+.card { display: block; width: calc(300 * var(--u)); flex: none; color: inherit; text-decoration: none; }
+.card:nth-child(1) { margin-left: calc(2 * var(--u)); }
+.card:nth-child(2) { margin-left: calc(294 * var(--u)); }
+.card:nth-child(3) { margin-left: calc(277 * var(--u)); }
+.card:nth-child(4) { margin-left: calc(2 * var(--u)); margin-top: calc(87 * var(--u)); }
+.card:nth-child(5) { margin-left: calc(294 * var(--u)); margin-top: calc(87 * var(--u)); }
+.cards .caption {
+  font-family: "Inter", sans-serif; font-size: calc(46 * var(--u)); line-height: 1.2;
+  height: calc(229 * var(--u)); margin-top: calc(29 * var(--u));
+}
 .card .img { transition: transform .15s, outline-color .15s; outline: 3px solid transparent; }
 .card:hover .img, .card:focus-visible .img { transform: scale(1.03); outline-color: #fff; }
 
@@ -95,24 +102,45 @@ body[data-page="projets"] .topnav .btn {
 .about .txt { flex: 1205; aspect-ratio: 1205 / 777; }
 .about .img { flex: 362; aspect-ratio: 1; }
 
-/* ---------- Galerie : dessins / assets / animations ---------- */
-.gal { display: grid; gap: 4rem; }
-.gal .row { display: grid; gap: 4rem; }
-.gal .r1 { grid-template-columns: 406fr 1168fr; }
-.gal .r1 .stack { display: flex; flex-direction: column; gap: 3rem; }
-.gal .r1 .stack .img { aspect-ratio: 406 / 362; }
-.gal .r1 > .img { aspect-ratio: 1168 / 779; }
-.gal .r2 { grid-template-columns: 946fr 632fr; }
-.gal .r2 .img { aspect-ratio: 946 / 779; }
-.gal .r2 .img + .img { aspect-ratio: 632 / 779; }
-.gal .r3 .img { aspect-ratio: 1642 / 779; }
+/* ---------- Galerie (frame 3 du .pen, canvas 1920 px) ---------- */
+body[data-page="galerie"] {
+  --u: calc(min(100vw, 1920px) / 1920);
+  padding: calc(25 * var(--u)) calc(60 * var(--u));
+  position: relative;
+  overflow-x: hidden;
+}
+body[data-page="galerie"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #f00;
+  clip-path: polygon(41.25% 100%, 100% 0, 100% 100%);
+  z-index: -1;
+}
+body[data-page="galerie"] h1 { font-size: calc(70 * var(--u)); }
+body[data-page="galerie"] .page-header { column-gap: calc(23 * var(--u)); }
+body[data-page="galerie"] .topnav { gap: calc(20 * var(--u)); }
+body[data-page="galerie"] .topnav .btn {
+  display: flex; align-items: center; height: calc(47 * var(--u)); padding: 0 calc(33 * var(--u));
+  font-size: calc(30 * var(--u));
+}
+body[data-page="galerie"] main { margin-top: 0; }
+body[data-page="galerie"] .menu { width: calc(889 * var(--u)); gap: calc(51 * var(--u)); margin-top: calc(306 * var(--u)); }
+body[data-page="galerie"] .menu .btn {
+  display: flex; align-items: center; justify-content: center;
+  height: calc(106 * var(--u)); padding: 0; font-size: calc(71 * var(--u));
+}
+
 .thumbs { display: flex; flex-wrap: wrap; gap: 4rem clamp(2rem, 8vw, 7rem); padding: 0 clamp(0rem, 6vw, 8rem); }
 .thumbs figure { width: min(100%, 362px); }
 
 @media (max-width: 800px) {
-  .cards .card { margin: 0 0 2.5rem !important; width: min(100%, 300px); }
+  body[data-page="projets"] { --u: .6px; }
+  .cards { margin-top: 2rem; gap: 0 1.5rem; }
+  .cards .card { margin: 0 0 2.5rem !important; }
   .cards .caption { height: auto; }
-  .projet, .gal .r1, .gal .r2 { grid-template-columns: 1fr; }
+  body[data-page="galerie"] { --u: .35px; }
+  .projet { grid-template-columns: 1fr; }
   .about { flex-direction: column; }
 }
 

@@ -3,7 +3,6 @@ const PAGES = {
   projets:    { label: "Projets",     href: "projets.html" },
   galerie:    { label: "Galerie",     href: "galerie.html" },
   moi:        { label: "Plus sur moi", href: "plus-sur-moi.html" },
-  dessins:    { label: "Dessins",     href: "dessins.html" },
   assets:     { label: "Assets",      href: "assets.html" },
   animations: { label: "Animations",  href: "animations.html" },
 };
@@ -13,9 +12,8 @@ const NAV_FOR = {
   projet:     ["accueil", "projets"],
   galerie:    ["accueil", "projets", "moi"],
   moi:        ["accueil", "projets", "galerie"],
-  dessins:    ["accueil", "galerie", "assets", "animations"],
-  assets:     ["accueil", "galerie", "dessins", "animations"],
-  animations: ["accueil", "galerie", "dessins", "assets"],
+  assets:     ["accueil", "galerie", "animations"],
+  animations: ["accueil", "galerie", "assets"],
 };
 
 const current = document.body.dataset.page;
