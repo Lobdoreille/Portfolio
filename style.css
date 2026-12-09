@@ -125,7 +125,11 @@ body[data-page="galerie"] .topnav .btn {
   font-size: calc(30 * var(--u));
 }
 body[data-page="galerie"] main { margin-top: 0; }
-body[data-page="galerie"] .menu { width: calc(889 * var(--u)); gap: calc(51 * var(--u)); margin-top: calc(306 * var(--u)); }
+body[data-page="galerie"] { min-height: 100vh; }
+body[data-page="galerie"] .menu {
+  position: absolute; left: calc(60 * var(--u)); top: 50%; transform: translateY(-50%);
+  width: calc(889 * var(--u)); gap: calc(51 * var(--u)); margin: 0;
+}
 body[data-page="galerie"] .menu .btn {
   display: flex; align-items: center; justify-content: center;
   height: calc(106 * var(--u)); padding: 0; font-size: calc(71 * var(--u));
