@@ -283,7 +283,7 @@
               "cornerRadius": 73,
               "id": "G5KCcC",
               "x": 71,
-              "y": 292,
+              "y": 337,
               "fill": "#CCCCCC",
               "width": 889,
               "height": 106
@@ -291,9 +291,39 @@
             {
               "type": "rectangle",
               "cornerRadius": 73,
+              "id": "M6aKv7",
+              "x": 524,
+              "y": 73,
+              "fill": "#CCCCCC",
+              "width": 269,
+              "height": 74
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "DINAO",
+              "x": 827,
+              "y": 73,
+              "fill": "#CCCCCC",
+              "width": 269,
+              "height": 74
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "fJ60r",
+              "x": 1114,
+              "y": 73,
+              "fill": "#CCCCCC",
+              "width": 341,
+              "height": 74
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
               "id": "FEZOg",
               "x": 71,
-              "y": 434,
+              "y": 479,
               "fill": "#CCCCCC",
               "width": 889,
               "height": 106
@@ -303,7 +333,7 @@
               "cornerRadius": 73,
               "id": "u0PUw7",
               "x": 71,
-              "y": 591,
+              "y": 636,
               "fill": "#CCCCCC",
               "width": 889,
               "height": 106
@@ -312,7 +342,7 @@
               "type": "text",
               "id": "qU3VV",
               "x": 366,
-              "y": 292,
+              "y": 337,
               "fill": "#000000",
               "content": "Dessins",
               "fontFamily": "Roboto Mono",
@@ -321,11 +351,53 @@
             },
             {
               "type": "text",
-              "id": "TUUux",
-              "x": 89,
-              "y": 597,
+              "id": "AUs6B",
+              "x": 575,
+              "y": 86,
               "fill": "#000000",
-              "content": "Animations de projet",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "Acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "u3CsJ",
+              "x": 866,
+              "y": 86,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "Projets",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "HcLS6",
+              "x": 1145,
+              "y": 81,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 297,
+              "height": 47,
+              "content": "Plus sur moi",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "TUUux",
+              "x": 289,
+              "y": 636,
+              "fill": "#000000",
+              "content": "Animations ",
               "fontFamily": "Roboto Mono",
               "fontSize": 71,
               "fontWeight": "normal"
@@ -333,10 +405,10 @@
             {
               "type": "text",
               "id": "QNkVM",
-              "x": 175,
-              "y": 440,
+              "x": 385,
+              "y": 485,
               "fill": "#000000",
-              "content": "Assets de projet",
+              "content": "Assets ",
               "fontFamily": "Roboto Mono",
               "fontSize": 71,
               "fontWeight": "normal"
@@ -367,26 +439,58 @@
               "fontWeight": "normal"
             },
             {
-              "type": "text",
-              "id": "SIyLI",
-              "x": 66,
-              "y": 266,
-              "fill": "#ccccccff",
-              "content": "model vivant",
-              "fontFamily": "Roboto Mono",
-              "fontSize": 50,
-              "fontWeight": "normal"
+              "type": "rectangle",
+              "id": "ruYRz",
+              "x": 139,
+              "y": 310,
+              "fill": "#ff0000ff",
+              "width": 406,
+              "height": 362
             },
             {
-              "type": "text",
-              "id": "L6Utu",
-              "x": 66,
-              "y": 1235,
-              "fill": "#ccccccff",
-              "content": "dessin d'observation",
-              "fontFamily": "Roboto Mono",
-              "fontSize": 50,
-              "fontWeight": "normal"
+              "type": "rectangle",
+              "id": "wAU6u",
+              "x": 139,
+              "y": 727,
+              "fill": "#ff0000ff",
+              "width": 406,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "aiJ5a",
+              "x": 612.3087431693989,
+              "y": 310,
+              "fill": "#ff0000ff",
+              "width": 1168,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "aZbWO",
+              "x": 139,
+              "y": 1162,
+              "fill": "#ff0000ff",
+              "width": 946,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "WxRZQ",
+              "x": 1148.4262295081971,
+              "y": 1162,
+              "fill": "#ff0000ff",
+              "width": 632,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "d1Qfi",
+              "x": 139,
+              "y": 2044,
+              "fill": "#ff0000ff",
+              "width": 1642,
+              "height": 779
             }
           ]
         },
@@ -405,13 +509,368 @@
             {
               "type": "text",
               "id": "s0Bp8",
-              "x": 74,
-              "y": 37,
+              "x": 81,
+              "y": 45,
               "fill": "#ccccccff",
-              "content": "Assets de projet",
+              "content": "Assets ",
               "fontFamily": "Roboto Mono",
               "fontSize": 100,
               "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "tHeXK",
+              "x": 504,
+              "y": 76,
+              "fill": "#CCCCCC",
+              "width": 269,
+              "height": 74
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "qvRvu",
+              "x": 803,
+              "y": 76,
+              "fill": "#CCCCCC",
+              "width": 269,
+              "height": 74
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "Pe30w",
+              "x": 1086,
+              "y": 76,
+              "fill": "#CCCCCC",
+              "width": 269,
+              "height": 74
+            },
+            {
+              "type": "text",
+              "id": "jgNBe",
+              "x": 548,
+              "y": 89,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "a7J3Ki",
+              "x": 847,
+              "y": 89,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "desssin",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "YQyxQ",
+              "x": 1112,
+              "y": 89,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "Animation",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "pcJtQ",
+              "x": 207,
+              "y": 330,
+              "fill": "#ff0000ff",
+              "width": 362,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "Y6Ied3",
+              "x": 804,
+              "y": 330,
+              "fill": "#ff0000ff",
+              "width": 362,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "TSRs6",
+              "x": 1395,
+              "y": 330,
+              "fill": "#ff0000ff",
+              "width": 362,
+              "height": 362
+            },
+            {
+              "type": "text",
+              "id": "MrjbD",
+              "x": 1395,
+              "y": 725,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 365,
+              "height": 169,
+              "content": "Strike Or Sink\n",
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "LoqtT",
+              "x": 207,
+              "y": 708,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 362,
+              "height": 229,
+              "content": "The journalist\n",
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "UVx2y",
+              "x": 801,
+              "y": 709,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 554,
+              "height": 169,
+              "content": "Quadrant\n",
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ffiWk",
+          "x": -2401,
+          "y": -298,
+          "name": "Frame 6",
+          "clip": true,
+          "width": 1920,
+          "height": 1080,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "DUYyf",
+              "x": 44,
+              "y": 56,
+              "fill": "#bfbfbfff",
+              "content": "Plus sur moi",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 100,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "wcLF8",
+              "x": 1401,
+              "y": 255,
+              "fill": "#ff0000ff",
+              "width": 362,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "jA0q0",
+              "x": 44,
+              "y": 255,
+              "fill": "#48ff00ff",
+              "width": 1205,
+              "height": 777
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "SQBd0",
+          "x": 4212,
+          "y": 1337,
+          "name": "Frame 7",
+          "clip": true,
+          "width": 1920,
+          "height": 1080,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "bQO2k",
+              "x": 56,
+              "y": 51,
+              "fill": "#ccccccff",
+              "content": "Animations",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 100,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "C4DVP3",
+              "x": 142,
+              "y": 339,
+              "fill": "#ff0000ff",
+              "width": 362,
+              "height": 362
+            },
+            {
+              "type": "text",
+              "id": "zBFf0",
+              "x": 142,
+              "y": 734,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 365,
+              "height": 169,
+              "content": "Strike Or Sink\n",
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bJpD7",
+          "x": -2385,
+          "y": 1706,
+          "name": "Frame 8",
+          "clip": true,
+          "width": 1920,
+          "height": 2435,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "fylZA",
+              "x": 62,
+              "y": 58,
+              "fill": "#bfbfbfff",
+              "content": "The Journalist",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 100,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "f3LOl",
+              "x": 1036,
+              "y": 78,
+              "fill": "#48ff00ff",
+              "width": 830,
+              "height": 481
+            },
+            {
+              "type": "rectangle",
+              "id": "BL8b1",
+              "x": 103,
+              "y": 295,
+              "fill": "#48ff00ff",
+              "width": 830,
+              "height": 570
+            },
+            {
+              "type": "rectangle",
+              "id": "TWyM1",
+              "x": 103,
+              "y": 897,
+              "fill": "#48ff00ff",
+              "width": 830,
+              "height": 570
+            },
+            {
+              "type": "rectangle",
+              "id": "Amcdl",
+              "x": 1036,
+              "y": 1524,
+              "fill": "#48ff00ff",
+              "width": 830,
+              "height": 841
+            },
+            {
+              "type": "text",
+              "id": "uTNzz",
+              "x": 1083.2422691505985,
+              "y": 97.54824965616899,
+              "fill": "#000000",
+              "content": "Equipe : ",
+              "fontFamily": "Inter",
+              "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "hMkE6",
+              "x": 123,
+              "y": 319,
+              "fill": "#000000",
+              "content": "Contexte : ",
+              "fontFamily": "Inter",
+              "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "nNkm9",
+              "x": 123,
+              "y": 928,
+              "fill": "#000000",
+              "content": "Le jeu : ",
+              "fontFamily": "Inter",
+              "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "adqMh",
+              "x": 1083,
+              "y": 1551,
+              "fill": "#000000",
+              "content": "texte explicatif",
+              "fontFamily": "Inter",
+              "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "jIv6W",
+              "x": 1036,
+              "y": 626,
+              "fill": "#ff0000ff",
+              "width": 830,
+              "height": 841
+            },
+            {
+              "type": "rectangle",
+              "id": "k6DVP",
+              "x": 123,
+              "y": 1524,
+              "fill": "#ff0000ff",
+              "width": 830,
+              "height": 841
             }
           ]
         }
