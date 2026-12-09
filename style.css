@@ -104,3 +104,5 @@ main { margin-top: 3rem; }
   .projet, .gal .r1, .gal .r2 { grid-template-columns: 1fr; }
   .about { flex-direction: column; }
 }
+
+.img img { display: block; width: 100%; height: 100%; object-fit: cover; }
