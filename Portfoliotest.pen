@@ -759,7 +759,7 @@
           "name": "Frame 8",
           "clip": true,
           "width": 1920,
-          "height": 2435,
+          "height": 3219,
           "fill": "#090f1aff",
           "layout": "none",
           "children": [
@@ -811,6 +811,15 @@
               "height": 841
             },
             {
+              "type": "rectangle",
+              "id": "ugEdP",
+              "x": 123,
+              "y": 2486,
+              "fill": "#48ff00ff",
+              "width": 1678,
+              "height": 433
+            },
+            {
               "type": "text",
               "id": "uTNzz",
               "x": 1083.2422691505985,
@@ -846,10 +855,21 @@
             {
               "type": "text",
               "id": "adqMh",
-              "x": 1083,
-              "y": 1551,
+              "x": 1101,
+              "y": 1567,
               "fill": "#000000",
               "content": "texte explicatif",
+              "fontFamily": "Inter",
+              "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "BkJsZ",
+              "x": 181,
+              "y": 2518,
+              "fill": "#000000",
+              "content": "piste d'amelioration",
               "fontFamily": "Inter",
               "fontSize": 70,
               "fontWeight": "normal"
@@ -871,6 +891,174 @@
               "fill": "#ff0000ff",
               "width": 830,
               "height": 841
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qJxVj",
+          "x": 4212,
+          "y": 2504,
+          "name": "Frame 9",
+          "clip": true,
+          "width": 1920,
+          "height": 2331,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "a992e",
+              "x": 55,
+              "y": 28,
+              "fill": "#ccccccff",
+              "content": "Animations",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 100,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "CpW0h",
+              "x": 55,
+              "y": 160,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 365,
+              "height": 169,
+              "content": "Strike Or Sink\n",
+              "fontFamily": "Inter",
+              "fontSize": 55,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "sC0P6",
+              "x": 139,
+              "y": 387,
+              "fill": "#ff0000ff",
+              "width": 406,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "sYUEa",
+              "x": 139,
+              "y": 804,
+              "fill": "#ff0000ff",
+              "width": 406,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "icXQ2",
+              "x": 612.3087431693984,
+              "y": 387,
+              "fill": "#ff0000ff",
+              "width": 1168,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "D37bfN",
+              "x": 139,
+              "y": 1335,
+              "fill": "#ff0000ff",
+              "width": 946,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "DWVQP",
+              "x": 1148.4262295081971,
+              "y": 1335,
+              "fill": "#ff0000ff",
+              "width": 632,
+              "height": 779
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FTOJv",
+          "x": 6424,
+          "y": -298,
+          "name": "Frame 9",
+          "clip": true,
+          "width": 1920,
+          "height": 2331,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "QqwGE",
+              "x": 55,
+              "y": 28,
+              "fill": "#ccccccff",
+              "content": "Assetes",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 100,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "l4Xxwq",
+              "x": 55,
+              "y": 160,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 365,
+              "height": 169,
+              "content": "Strike Or Sink\n",
+              "fontFamily": "Inter",
+              "fontSize": 55,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "z9y7O",
+              "x": 139,
+              "y": 387,
+              "fill": "#ff0000ff",
+              "width": 406,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "khLrj",
+              "x": 139,
+              "y": 804,
+              "fill": "#ff0000ff",
+              "width": 406,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "VGoBc",
+              "x": 612.3087431693984,
+              "y": 387,
+              "fill": "#ff0000ff",
+              "width": 1168,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "dI1PA",
+              "x": 139,
+              "y": 1335,
+              "fill": "#ff0000ff",
+              "width": 946,
+              "height": 779
+            },
+            {
+              "type": "rectangle",
+              "id": "gwTZ2",
+              "x": 1148.4262295081971,
+              "y": 1335,
+              "fill": "#ff0000ff",
+              "width": 632,
+              "height": 779
             }
           ]
         }
