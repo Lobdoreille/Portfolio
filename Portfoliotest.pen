@@ -108,8 +108,8 @@
         {
           "type": "frame",
           "id": "sr6VO",
-          "x": -278,
-          "y": 959,
+          "x": -248,
+          "y": 1030,
           "name": "Frame 2",
           "clip": true,
           "width": 1920,
@@ -324,7 +324,7 @@
               "textGrowth": "fixed-width-height",
               "width": 156,
               "height": 34,
-              "content": "Projets",
+              "content": "Galerie",
               "fontFamily": "Roboto Mono",
               "fontSize": 30,
               "fontWeight": "normal"
@@ -413,7 +413,17 @@
               "cornerRadius": 73,
               "id": "FEZOg",
               "x": 60,
-              "y": 408,
+              "y": 354,
+              "fill": "#CCCCCC",
+              "width": 889,
+              "height": 106
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "wln2w",
+              "x": 60,
+              "y": 664,
               "fill": "#CCCCCC",
               "width": 889,
               "height": 106
@@ -423,7 +433,7 @@
               "cornerRadius": 73,
               "id": "u0PUw7",
               "x": 60,
-              "y": 565,
+              "y": 511,
               "fill": "#CCCCCC",
               "width": 889,
               "height": 106
@@ -474,7 +484,7 @@
               "type": "text",
               "id": "TUUux",
               "x": 278,
-              "y": 565,
+              "y": 511,
               "fill": "#000000",
               "content": "Animations ",
               "fontFamily": "Roboto Mono",
@@ -484,10 +494,21 @@
             {
               "type": "text",
               "id": "QNkVM",
-              "x": 374,
-              "y": 414,
+              "x": 443,
+              "y": 360,
               "fill": "#000000",
-              "content": "Assets ",
+              "content": "2D",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 71,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "e03JBS",
+              "x": 443,
+              "y": 670,
+              "fill": "#000000",
+              "content": "3D",
               "fontFamily": "Roboto Mono",
               "fontSize": 71,
               "fontWeight": "normal"
@@ -496,176 +517,97 @@
         },
         {
           "type": "frame",
-          "id": "j7p4Lq",
-          "x": 1860,
-          "y": 1007,
-          "name": "Frame 4",
-          "clip": true,
-          "width": 1920,
-          "height": 2993,
-          "fill": "#090f1aff",
-          "layout": "none",
-          "children": [
-            {
-              "type": "text",
-              "id": "qkQj3",
-              "x": 66,
-              "y": 30,
-              "fill": "#ccccccff",
-              "content": "Dessins",
-              "fontFamily": "Roboto Mono",
-              "fontSize": 100,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "rectangle",
-              "id": "ruYRz",
-              "x": 139,
-              "y": 310,
-              "fill": "#ff0000ff",
-              "width": 406,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "wAU6u",
-              "x": 139,
-              "y": 727,
-              "fill": "#ff0000ff",
-              "width": 406,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "aiJ5a",
-              "x": 612.3087431693989,
-              "y": 310,
-              "fill": "#ff0000ff",
-              "width": 1168,
-              "height": 779
-            },
-            {
-              "type": "rectangle",
-              "id": "aZbWO",
-              "x": 139,
-              "y": 1162,
-              "fill": "#ff0000ff",
-              "width": 946,
-              "height": 779
-            },
-            {
-              "type": "rectangle",
-              "id": "WxRZQ",
-              "x": 1148.4262295081971,
-              "y": 1162,
-              "fill": "#ff0000ff",
-              "width": 632,
-              "height": 779
-            },
-            {
-              "type": "rectangle",
-              "id": "d1Qfi",
-              "x": 139,
-              "y": 2044,
-              "fill": "#ff0000ff",
-              "width": 1642,
-              "height": 779
-            }
-          ]
-        },
-        {
-          "type": "frame",
           "id": "GdnkB",
-          "x": 4212,
-          "y": -298,
+          "x": 4197,
+          "y": -296,
           "name": "Frame 5",
           "clip": true,
           "width": 1920,
-          "height": 1080,
+          "height": 1599,
           "fill": "#090f1aff",
           "layout": "none",
           "children": [
             {
               "type": "text",
               "id": "s0Bp8",
-              "x": 81,
-              "y": 45,
+              "x": 52,
+              "y": 43,
               "fill": "#ccccccff",
-              "content": "Assets ",
+              "content": "2D",
               "fontFamily": "Roboto Mono",
-              "fontSize": 100,
+              "fontSize": 70,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "tHeXK",
-              "x": 504,
-              "y": 76,
+              "x": 195,
+              "y": 59,
               "fill": "#CCCCCC",
-              "width": 269,
-              "height": 74
+              "width": 250,
+              "height": 59
             },
             {
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "qvRvu",
-              "x": 803,
-              "y": 76,
+              "x": 472.48636057635576,
+              "y": 59,
               "fill": "#CCCCCC",
-              "width": 269,
-              "height": 74
+              "width": 250,
+              "height": 59
             },
             {
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "Pe30w",
-              "x": 1086,
-              "y": 76,
+              "x": 735.123952693777,
+              "y": 59,
               "fill": "#CCCCCC",
-              "width": 269,
-              "height": 74
+              "width": 250,
+              "height": 59
             },
             {
               "type": "text",
               "id": "jgNBe",
-              "x": 548,
-              "y": 89,
+              "x": 240,
+              "y": 71,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
               "width": 218,
               "height": 47,
               "content": "acceuil",
               "fontFamily": "Roboto Mono",
-              "fontSize": 40,
+              "fontSize": 30,
               "fontWeight": "normal"
             },
             {
               "type": "text",
               "id": "a7J3Ki",
-              "x": 847,
-              "y": 89,
+              "x": 572,
+              "y": 71,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
-              "width": 218,
+              "width": 49,
               "height": 47,
-              "content": "desssin",
+              "content": "3D",
               "fontFamily": "Roboto Mono",
-              "fontSize": 40,
+              "fontSize": 30,
               "fontWeight": "normal"
             },
             {
               "type": "text",
               "id": "YQyxQ",
-              "x": 1112,
-              "y": 89,
+              "x": 767,
+              "y": 71,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
               "width": 218,
               "height": 47,
               "content": "Animation",
               "fontFamily": "Roboto Mono",
-              "fontSize": 40,
+              "fontSize": 30,
               "fontWeight": "normal"
             },
             {
@@ -673,6 +615,15 @@
               "id": "pcJtQ",
               "x": 207,
               "y": 330,
+              "fill": "#ff0000ff",
+              "width": 362,
+              "height": 362
+            },
+            {
+              "type": "rectangle",
+              "id": "IZoCa",
+              "x": 207,
+              "y": 937,
               "fill": "#ff0000ff",
               "width": 362,
               "height": 362
@@ -725,6 +676,20 @@
             },
             {
               "type": "text",
+              "id": "v6zz3U",
+              "x": 207,
+              "y": 1315,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 362,
+              "height": 229,
+              "content": "autres",
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
               "id": "UVx2y",
               "x": 801,
               "y": 709,
@@ -735,6 +700,103 @@
               "content": "Quadrant\n",
               "fontFamily": "Inter",
               "fontSize": 46,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cNNt2",
+          "x": 4220,
+          "y": -2086,
+          "name": "Frame 5.2",
+          "clip": true,
+          "width": 1920,
+          "height": 1599,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "jPewG",
+              "x": 52,
+              "y": 43,
+              "fill": "#ccccccff",
+              "content": "3D",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "i4H7G",
+              "x": 170,
+              "y": 59,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "t0zfnu",
+              "x": 447.48636057635576,
+              "y": 59,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "K16vzn",
+              "x": 710.123952693777,
+              "y": 59,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "text",
+              "id": "wW1a1",
+              "x": 215,
+              "y": 71,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "FI3NE",
+              "x": 551,
+              "y": 71,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 42,
+              "height": 47,
+              "content": "2D",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "YPTCi",
+              "x": 742,
+              "y": 71,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "Animation",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
               "fontWeight": "normal"
             }
           ]
@@ -786,7 +848,7 @@
           "type": "frame",
           "id": "SQBd0",
           "x": 4212,
-          "y": 1337,
+          "y": 1424,
           "name": "Frame 7",
           "clip": true,
           "width": 1920,
@@ -827,6 +889,78 @@
               "fontFamily": "Inter",
               "fontSize": 46,
               "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "OzJqR",
+              "x": 735,
+              "y": 97,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "Byp0h",
+              "x": 1012.4863605763558,
+              "y": 97,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "xxJtK",
+              "x": 1275.123952693777,
+              "y": 97,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "text",
+              "id": "D0ctz",
+              "x": 780,
+              "y": 109,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "Oel7w",
+              "x": 1112,
+              "y": 109,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 49,
+              "height": 47,
+              "content": "3D",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "D9MQY",
+              "x": 1376,
+              "y": 109,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "2D",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
             }
           ]
         },
@@ -850,126 +984,205 @@
               "fill": "#bfbfbfff",
               "content": "The Journalist",
               "fontFamily": "Roboto Mono",
-              "fontSize": 100,
+              "fontSize": 70,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "f3LOl",
-              "x": 1036,
-              "y": 78,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 481
-            },
-            {
-              "type": "rectangle",
+              "cornerRadius": 47,
               "id": "BL8b1",
-              "x": 103,
-              "y": 295,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
+              "x": 62,
+              "y": 441,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 122
             },
             {
               "type": "rectangle",
-              "id": "TWyM1",
-              "x": 103,
-              "y": 897,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
+              "cornerRadius": 47,
+              "id": "cJzm7",
+              "x": 62,
+              "y": 306,
+              "fill": "#bfbfbfff",
+              "width": 398,
+              "height": 104
             },
             {
               "type": "rectangle",
-              "id": "Amcdl",
-              "x": 1036,
-              "y": 1524,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 841
+              "cornerRadius": 47,
+              "id": "fHdg1",
+              "x": 62,
+              "y": 601,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 364
             },
             {
               "type": "rectangle",
-              "id": "ugEdP",
-              "x": 123,
-              "y": 2486,
-              "fill": "#48ff00ff",
-              "width": 1678,
-              "height": 433
+              "cornerRadius": 47,
+              "id": "Zt8Tt",
+              "x": 62,
+              "y": 1003,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 249
             },
             {
               "type": "text",
-              "id": "uTNzz",
-              "x": 1083.2422691505985,
-              "y": 97.54824965616899,
+              "id": "pnqR1",
+              "x": 95,
+              "y": 322,
               "fill": "#000000",
-              "content": "Equipe : ",
+              "content": "Equipe : 4 personnes\nMon role : Game artiste",
               "fontFamily": "Inter",
-              "fontSize": 70,
+              "fontSize": 30,
               "fontWeight": "normal"
             },
             {
               "type": "text",
-              "id": "hMkE6",
-              "x": 123,
-              "y": 319,
+              "id": "eKLA6",
+              "x": 89,
+              "y": 465,
               "fill": "#000000",
-              "content": "Contexte : ",
+              "textGrowth": "fixed-width-height",
+              "width": 668,
+              "height": 86,
+              "content": "Ce jeu a été réalisé lors d’une Game Jam organisée par l’association de notre école. Celle-ci s’articule autour de 48 heures intensives de développement autour du mot : timer\n",
               "fontFamily": "Inter",
-              "fontSize": 70,
+              "fontSize": 20,
               "fontWeight": "normal"
             },
             {
               "type": "text",
-              "id": "nNkm9",
-              "x": 123,
-              "y": 928,
+              "id": "SJrtH",
+              "x": 101,
+              "y": 634,
               "fill": "#000000",
-              "content": "Le jeu : ",
+              "textGrowth": "fixed-width-height",
+              "width": 612,
+              "height": 295,
+              "content": "Dans The Journalist, vous incarnez un journaliste travaillant pour le journal national d’un gouvernement totalitaire. Vous devez manipuler les informations afin d’influencer les masses et ainsi maintenir votre gouvernement au pouvoir.\n\nPour le gameplay, l’idée était de mettre en place une jauge représentant l’orientation politique de la population : en bleu, la droite, et en rouge, la gauche. Plus le curseur se rapproche des extrêmes, plus les idées de la population deviennent radicales. Pour influencer cette jauge, le joueur dispose de plusieurs réponses aux actualités reçues par fax. Leur position dans le journal détermine également le nombre de points gagnés.",
               "fontFamily": "Inter",
-              "fontSize": 70,
+              "fontSize": 20,
               "fontWeight": "normal"
             },
             {
               "type": "text",
-              "id": "adqMh",
-              "x": 1101,
-              "y": 1567,
-              "fill": "#000000",
-              "content": "texte explicatif",
+              "id": "HKrJZ",
+              "x": 93.8426153782325,
+              "y": 1024.6257043744495,
+              "fill": "#000000ff",
+              "textGrowth": "fixed-width-height",
+              "width": 619,
+              "height": 130,
+              "content": "Pour la direction artistique, nous avons choisi une esthétique inspirée de la fin du XIXe et du début du XXe siècle, à l’époque où la presse papier était à son apogée. Nous avons représenté le plateau de jeu sous la forme d’une imprimante industrielle afin de renforcer l’idée que le joueur imprime et modifie réellement l’actualité. Les personnages des illustrations utilisent également des formes géométriques pour symboliser les idées qu’ils véhiculent.\n",
               "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "BkJsZ",
-              "x": 181,
-              "y": 2518,
-              "fill": "#000000",
-              "content": "piste d'amelioration",
-              "fontFamily": "Inter",
-              "fontSize": 70,
+              "fontSize": 20,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "jIv6W",
-              "x": 1036,
-              "y": 626,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
+              "cornerRadius": 73,
+              "id": "M7T9t",
+              "x": 693,
+              "y": 84,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
             },
             {
               "type": "rectangle",
-              "id": "k6DVP",
-              "x": 123,
-              "y": 1524,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
+              "cornerRadius": 73,
+              "id": "czl1z",
+              "x": 907,
+              "y": 84.01611170784099,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
+            },
+            {
+              "type": "text",
+              "id": "XgiG6",
+              "x": 729.5381310418907,
+              "y": 87.31364124597212,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "r7kerr",
+              "x": 934.9409237379159,
+              "y": 87.32975295381311,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Projets",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "T4ndb",
+              "x": 889,
+              "y": 387,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/Capture%20d%27%C3%A9cran%202026-01-19%20232044.png",
+                "mode": "cover"
+              },
+              "width": 939,
+              "height": 528
+            },
+            {
+              "type": "rectangle",
+              "id": "RaMxy",
+              "x": 1258,
+              "y": 1165,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/Game%20Jam%20grille%20FINAL.png",
+                "mode": "cover"
+              },
+              "width": 503,
+              "height": 896
+            },
+            {
+              "type": "rectangle",
+              "id": "o5a98",
+              "x": 124,
+              "y": 1406,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/jauge%20deux.png",
+                "mode": "cover"
+              },
+              "width": 757,
+              "height": 222
+            },
+            {
+              "type": "rectangle",
+              "id": "lJSRc",
+              "x": 157,
+              "y": 1733,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/petite%20cartes%20journeaux.png",
+                "mode": "cover"
+              },
+              "width": 898,
+              "height": 328
             }
           ]
         },
@@ -977,7 +1190,7 @@
           "type": "frame",
           "id": "qJxVj",
           "x": 4212,
-          "y": 2504,
+          "y": 2583,
           "name": "Frame 9",
           "clip": true,
           "width": 1920,
@@ -1054,6 +1267,54 @@
               "fill": "#ff0000ff",
               "width": 632,
               "height": 779
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "clmLP",
+              "x": 696,
+              "y": 74,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "U44fY",
+              "x": 973.4863605763558,
+              "y": 74,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "text",
+              "id": "MigU7",
+              "x": 741,
+              "y": 86,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "LtUOR",
+              "x": 1028,
+              "y": 86,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 139,
+              "height": 47,
+              "content": "Galerie",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
             }
           ]
         },
@@ -1065,7 +1326,7 @@
           "name": "Frame 9",
           "clip": true,
           "width": 1920,
-          "height": 2331,
+          "height": 3733,
           "fill": "#090f1aff",
           "layout": "none",
           "children": [
@@ -1075,7 +1336,7 @@
               "x": 55,
               "y": 28,
               "fill": "#ccccccff",
-              "content": "Assetes",
+              "content": "2D",
               "fontFamily": "Roboto Mono",
               "fontSize": 100,
               "fontWeight": "normal"
@@ -1089,55 +1350,168 @@
               "textGrowth": "fixed-width-height",
               "width": 365,
               "height": 169,
-              "content": "Strike Or Sink\n",
+              "content": "The journaliste",
               "fontFamily": "Inter",
               "fontSize": 55,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "z9y7O",
-              "x": 139,
-              "y": 387,
-              "fill": "#ff0000ff",
-              "width": 406,
-              "height": 362
+              "cornerRadius": 73,
+              "id": "Nmu8B",
+              "x": 229,
+              "y": 70,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
             },
             {
               "type": "rectangle",
-              "id": "khLrj",
-              "x": 139,
-              "y": 804,
-              "fill": "#ff0000ff",
-              "width": 406,
-              "height": 362
+              "cornerRadius": 73,
+              "id": "n9pPYx",
+              "x": 506.48636057635576,
+              "y": 70,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "text",
+              "id": "eClG2",
+              "x": 274,
+              "y": 82,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "gOBk0",
+              "x": 572,
+              "y": 82,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 150,
+              "height": 47,
+              "content": "Galerie",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "VGoBc",
-              "x": 612.3087431693984,
-              "y": 387,
-              "fill": "#ff0000ff",
-              "width": 1168,
-              "height": 779
+              "id": "byIoa",
+              "x": 62,
+              "y": 398,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/Capture%20d%27%C3%A9cran%202026-01-19%20232044.png",
+                "mode": "cover"
+              },
+              "width": 1137,
+              "height": 639
             },
             {
               "type": "rectangle",
-              "id": "dI1PA",
-              "x": 139,
-              "y": 1335,
-              "fill": "#ff0000ff",
-              "width": 946,
-              "height": 779
+              "id": "YLg58",
+              "x": 1339,
+              "y": 398,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/Game%20Jam%20grille%20FINAL.png",
+                "mode": "cover"
+              },
+              "width": 503,
+              "height": 896
             },
             {
               "type": "rectangle",
-              "id": "gwTZ2",
-              "x": 1148.4262295081971,
-              "y": 1335,
-              "fill": "#ff0000ff",
-              "width": 632,
-              "height": 779
+              "id": "N7SgOg",
+              "x": 62,
+              "y": 1118,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/jauge%20deux.png",
+                "mode": "cover"
+              },
+              "width": 757,
+              "height": 222
+            },
+            {
+              "type": "rectangle",
+              "id": "kVrFj",
+              "x": -3631.6826216975114,
+              "y": -190.01399902663434,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "mode": "cover"
+              },
+              "width": 2390,
+              "height": 1605
+            },
+            {
+              "type": "rectangle",
+              "id": "kdA8h",
+              "x": -3631.6826216975114,
+              "y": -190.01399902663434,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "mode": "cover"
+              },
+              "width": 2560,
+              "height": 2135
+            },
+            {
+              "type": "rectangle",
+              "id": "gUJrE",
+              "x": 62,
+              "y": 1458,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/lampe%20bureau.png",
+                "mode": "cover"
+              },
+              "width": 459,
+              "height": 383
+            },
+            {
+              "type": "rectangle",
+              "id": "CiPJg",
+              "x": 117,
+              "y": 2126,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/journale%20bureau.png",
+                "mode": "cover"
+              },
+              "width": 514,
+              "height": 345
+            },
+            {
+              "type": "rectangle",
+              "id": "BggbP",
+              "x": 833,
+              "y": 2126,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/the%20journaliste/petite%20cartes%20journeaux.png",
+                "mode": "cover"
+              },
+              "width": 898,
+              "height": 1269
             }
           ]
         },
@@ -1161,7 +1535,7 @@
               "fill": "#bfbfbfff",
               "content": "Strike or sink",
               "fontFamily": "Roboto Mono",
-              "fontSize": 100,
+              "fontSize": 70,
               "fontWeight": "normal"
             },
             {
@@ -1422,7 +1796,7 @@
               "fill": "#bfbfbfff",
               "content": "Blocktober",
               "fontFamily": "Roboto Mono",
-              "fontSize": 100,
+              "fontSize": 70,
               "fontWeight": "normal"
             }
           ]
@@ -1565,7 +1939,7 @@
               "fill": "#bfbfbfff",
               "content": "9 Lives ago",
               "fontFamily": "Roboto Mono",
-              "fontSize": 100,
+              "fontSize": 70,
               "fontWeight": "normal"
             }
           ]
@@ -1590,7 +1964,7 @@
               "fill": "#bfbfbfff",
               "content": "quadrant",
               "fontFamily": "Roboto Mono",
-              "fontSize": 100,
+              "fontSize": 70,
               "fontWeight": "normal"
             },
             {
@@ -1712,6 +2086,20 @@
               "height": 841
             }
           ]
+        },
+        {
+          "type": "rectangle",
+          "id": "TQTSi",
+          "x": 7072,
+          "y": 1123,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "images/the%20journaliste/bureau.png",
+            "mode": "cover"
+          },
+          "width": 1070,
+          "height": 602
         }
       ]
     }
