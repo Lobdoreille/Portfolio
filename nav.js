@@ -1,10 +1,11 @@
 const PAGES = {
-  accueil:    { label: "Accueil",     href: "index.html" },
-  projets:    { label: "Projets",     href: "projets.html" },
-  galerie:    { label: "Galerie",     href: "galerie.html" },
+  accueil:    { label: "Accueil",      href: "index.html" },
+  projets:    { label: "Projets",      href: "projets.html" },
+  galerie:    { label: "Galerie",      href: "galerie.html" },
   moi:        { label: "Plus sur moi", href: "plus-sur-moi.html" },
-  assets:     { label: "Assets",      href: "assets.html" },
-  animations: { label: "Animations",  href: "animations.html" },
+  "2d":       { label: "2D",           href: "2d.html" },
+  "3d":       { label: "3D",           href: "3d.html" },
+  animations: { label: "Animations",   href: "animations.html" },
 };
 
 const NAV_FOR = {
@@ -12,8 +13,10 @@ const NAV_FOR = {
   projet:     ["accueil", "projets"],
   galerie:    ["accueil", "projets", "moi"],
   moi:        ["accueil", "projets", "galerie"],
-  assets:     ["accueil", "galerie", "animations"],
-  animations: ["accueil", "galerie", "assets"],
+  "2d":       ["accueil", "3d", "animations"],
+  "3d":       ["accueil", "2d", "animations"],
+  animations: ["accueil", "3d", "2d"],
+  detail:     ["accueil", "galerie"],
 };
 
 const current = document.body.dataset.page;
