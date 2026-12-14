@@ -873,15 +873,6 @@
               "fontWeight": "normal"
             },
             {
-              "type": "rectangle",
-              "id": "C4DVP3",
-              "x": 142,
-              "y": 339,
-              "fill": "#ff0000ff",
-              "width": 362,
-              "height": 362
-            },
-            {
               "type": "text",
               "id": "zBFf0",
               "x": 142,
@@ -966,6 +957,20 @@
               "fontFamily": "Roboto Mono",
               "fontSize": 30,
               "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "miP2U",
+              "x": 142,
+              "y": 419,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/cube/SOSCube.png",
+                "mode": "cover"
+              },
+              "width": 300,
+              "height": 300
             }
           ]
         },
@@ -1884,6 +1889,113 @@
               "fontFamily": "Roboto Mono",
               "fontSize": 30,
               "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "FwGLE",
+              "x": 70.69753163169935,
+              "y": 272.5876704968414,
+              "fill": "#bfbfbfff",
+              "width": 585,
+              "height": 104
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "HCxRB",
+              "x": 70.69753163169935,
+              "y": 430.5876704968414,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 292
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "RV3Zh",
+              "x": 68.69753163169935,
+              "y": 766.5876704968414,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 249
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "AGoaQ",
+              "x": 68.69753163169935,
+              "y": 1059.5876704968414,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 201
+            },
+            {
+              "type": "text",
+              "id": "JwYC7",
+              "x": 103.69753163169935,
+              "y": 288.5876704968414,
+              "fill": "#000000",
+              "content": "Equipe : 3 personnes\nMon role : Game artiste /GAme design",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "U7e1p",
+              "x": 105.69753163169935,
+              "y": 445.5876704968414,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 612,
+              "height": 295,
+              "content": "Strike or Sink est un shoot'em up dans lequel vous incarnez un vaisseau pirate qui doit détruire des vagues d'ennemis en pleine mer.\n\nPour Strike or Sink, nous voulions proposer un gameplay exigeant autour de la destruction des ennemis. En nous rapprochant d'un comportement réaliste, nous avons conçu des contrôles avec une rotation lente et de l'inertie. L'angle de tir des canons étant également limité, le joueur doit coordonner ses mouvements et ses tirs pour réussir à survivre aux vagues ennemies.",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "siOSv",
+              "x": 105.69753163169935,
+              "y": 804.5876704968414,
+              "fill": "#000000ff",
+              "textGrowth": "fixed-width-height",
+              "width": 619,
+              "height": 130,
+              "content": "Pour la direction artistique, nous avons rencontré plusieurs difficultés techniques. Nous avons donc abandonné une approche réaliste, riche en détails, au profit d'une esthétique de carte pirate. Ce choix nous a permis d'intégrer des éléments plus illustrés et lisibles à l'écran, sans surcharger le joueur d'informations. Les animations, plus détaillées, viennent quant à elles apporter du réalisme et renforcer l'immersion.\n",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "iywAc",
+              "x": 105.69753163169935,
+              "y": 1099.5876704968414,
+              "fill": "#000000ff",
+              "textGrowth": "fixed-width-height",
+              "width": 619,
+              "height": 130,
+              "content": "Concernant les pistes d'amélioration, nous aurions pu retravailler les illustrations des récifs, qui restent peu attrayantes, ainsi que la fumée utilisée comme indicateur de points de vie. Du côté du gameplay, une amélioration de l'intelligence artificielle des ennemis aurait également permis d'enrichir les affrontements.",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "pTlRR",
+              "x": 1440.6975316316993,
+              "y": 272.5876704968414,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/Planche%20Identit%C3%A9.png",
+                "mode": "cover"
+              },
+              "width": 316,
+              "height": 2370
             }
           ]
         },
@@ -1900,22 +2012,11 @@
           "layout": "none",
           "children": [
             {
-              "type": "text",
-              "id": "FT0lG",
-              "x": 61,
-              "y": 58,
-              "fill": "#bfbfbfff",
-              "content": "Blocktober",
-              "fontFamily": "Roboto Mono",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "eu9AO",
-              "x": 730,
-              "y": 84.01611170784145,
+              "x": 784,
+              "y": 86.01611170784145,
               "fill": "#CCCCCC",
               "width": 193,
               "height": 47
@@ -1923,8 +2024,8 @@
             {
               "type": "text",
               "id": "tu77m",
-              "x": 757.9409237379159,
-              "y": 87.32975295381311,
+              "x": 811.9409237379159,
+              "y": 89.32975295381311,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
               "width": 156,
@@ -1938,8 +2039,8 @@
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "v27Cq",
-              "x": 516,
-              "y": 84,
+              "x": 570,
+              "y": 86,
               "fill": "#CCCCCC",
               "width": 193,
               "height": 47
@@ -1947,8 +2048,8 @@
             {
               "type": "text",
               "id": "rruI7",
-              "x": 552.5381310418907,
-              "y": 87.31364124597258,
+              "x": 606.5381310418907,
+              "y": 89.31364124597258,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
               "width": 156,
@@ -1957,14 +2058,94 @@
               "fontFamily": "Roboto Mono",
               "fontSize": 30,
               "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "J8sPM",
+              "x": 61,
+              "y": 294,
+              "fill": "#bfbfbfff",
+              "width": 421,
+              "height": 104
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "I2gVLm",
+              "x": 61,
+              "y": 452,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 106
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "hNl7U",
+              "x": 61,
+              "y": 615,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 513
+            },
+            {
+              "type": "text",
+              "id": "j3KUS",
+              "x": 94,
+              "y": 310,
+              "fill": "#000000",
+              "content": "Equipe : 4 personnes\nMon role : Game design",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "i4jwdq",
+              "x": 96,
+              "y": 467,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 612,
+              "height": 295,
+              "content": "Ce jeu a été réalisé lors d'une Game Jam de 48 heures organisée par notre école, en collaboration avec MSI. Le thème de celle-ci était : « Compte a rebours ».\n",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "DPuMK",
+              "x": 98,
+              "y": 653,
+              "fill": "#000000ff",
+              "textGrowth": "fixed-width-height",
+              "width": 619,
+              "height": 403,
+              "content": "Dans ce jeu, vous incarnez un chat qui doit traverser une série de salles remplies d'énigmes. Pour cela, vous disposez d'un pouvoir qui vous permet, toutes les 30 secondes, de réinitialiser votre position et de faire apparaître un clone reproduisant exactement vos mouvements, mais aussi vos paroles. Vous devez alors exploiter ces doubles pour résoudre les différentes énigmes.\n\nTout le défi résidait dans le game design, car nous devions concevoir des énigmes exploitant les mécaniques de clonage de manière aussi intelligente et complète que possible.\n\nPour la direction artistique, celle-ci a été quelque peu mise de côté durant le développement. Nous avons néanmoins choisi un chat comme personnage principal en référence aux légendes qui l'entourent, notamment celle des neuf vies. Les clones représentent ainsi ses autres vies et, à chaque fin du décompte, le chat meurt pour renaître.",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "P3jFuo",
+              "x": 53,
+              "y": 41,
+              "fill": "#bfbfbfff",
+              "content": "9 Lives ago",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 70,
+              "fontWeight": "normal"
             }
           ]
         },
         {
           "type": "frame",
           "id": "o2zTx",
-          "x": -5283,
-          "y": 6289,
+          "x": -5311,
+          "y": 6306,
           "name": "projet4",
           "clip": true,
           "width": 1920,
@@ -1973,21 +2154,10 @@
           "layout": "none",
           "children": [
             {
-              "type": "text",
-              "id": "P3jFuo",
-              "x": 103,
-              "y": 32,
-              "fill": "#bfbfbfff",
-              "content": "9 Lives ago",
-              "fontFamily": "Roboto Mono",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "k2C6Mg",
-              "x": 822,
+              "x": 769,
               "y": 58.016111707841446,
               "fill": "#CCCCCC",
               "width": 193,
@@ -1996,7 +2166,7 @@
             {
               "type": "text",
               "id": "AJNos",
-              "x": 849.9409237379159,
+              "x": 796.9409237379159,
               "y": 61.32975295381311,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
@@ -2011,7 +2181,7 @@
               "type": "rectangle",
               "cornerRadius": 73,
               "id": "S0C2CL",
-              "x": 608,
+              "x": 555,
               "y": 58,
               "fill": "#CCCCCC",
               "width": 193,
@@ -2020,7 +2190,7 @@
             {
               "type": "text",
               "id": "eXTNz",
-              "x": 644.5381310418907,
+              "x": 591.5381310418907,
               "y": 61.313641245972576,
               "fill": "#000000",
               "textGrowth": "fixed-width-height",
@@ -2029,6 +2199,62 @@
               "content": "Acceuil",
               "fontFamily": "Roboto Mono",
               "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "F3MKaO",
+              "x": 137,
+              "y": 299,
+              "fill": "#bfbfbfff",
+              "width": 403,
+              "height": 104
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "mNf4W",
+              "x": 137,
+              "y": 457,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 243
+            },
+            {
+              "type": "text",
+              "id": "uh7O8",
+              "x": 170,
+              "y": 315,
+              "fill": "#000000",
+              "content": "Equipe : 3 personnes\nMon role : Game design",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "QxkT7",
+              "x": 170,
+              "y": 483,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 612,
+              "height": 295,
+              "content": "Ce petit niveau a été réalisé lors d'une semaine thématique consacrée au Blocktober. Le but était de réaliser le blocking d'un niveau de jeu de plateforme en 2D.\n\nCe niveau comporte trois parties, chacune conçue par l'un de nous. À travers ce blocking, nous voulions exploiter au maximum les mécaniques du jeu tout en proposant au joueur plusieurs possibilités pour résoudre les différentes situations.",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "FT0lG",
+              "x": 92,
+              "y": 32,
+              "fill": "#bfbfbfff",
+              "content": "Blocktober",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 70,
               "fontWeight": "normal"
             }
           ]
@@ -2102,6 +2328,75 @@
               "content": "Acceuil",
               "fontFamily": "Roboto Mono",
               "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "jytBv",
+              "x": 64,
+              "y": 233,
+              "fill": "#bfbfbfff",
+              "width": 585,
+              "height": 104
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "WLNmk",
+              "x": 64,
+              "y": 391,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 322
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 47,
+              "id": "RerKO",
+              "x": 64,
+              "y": 766,
+              "fill": "#bfbfbfff",
+              "width": 713,
+              "height": 258
+            },
+            {
+              "type": "text",
+              "id": "Xexd7",
+              "x": 97,
+              "y": 249,
+              "fill": "#000000",
+              "content": "Equipe : 2 personnes\nMon role : Game artiste /GAme design",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "ntlGq",
+              "x": 99,
+              "y": 406,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 612,
+              "height": 295,
+              "content": "Quadrant est un jeu de société en 1 contre 1 dans lequel vous devez accumuler le plus de points possible en volant les tuiles adverses, tout en défendant les vôtres grâce à vos propres tuiles et à vos pouvoirs.\n\nL’idée était de créer un jeu stratégique en 1 contre 1, avec plusieurs couches de gameplay, afin de proposer une expérience compétitive qui demande réflexion et anticipation. La mécanique des tuiles, simple au premier abord grâce à des notions de chiffres, se complexifie avec leurs différents motifs et les jetons de pouvoir, qui apportent des rebondissements et du dynamisme aux parties.\n",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "IHZlx",
+              "x": 101,
+              "y": 804,
+              "fill": "#000000ff",
+              "textGrowth": "fixed-width-height",
+              "width": 619,
+              "height": 130,
+              "content": "Pour la direction artistique, nous souhaitions initialement créer quelque chose de très abstrait, mais nous avons finalement choisi une esthétique inspirée du monde numérique et du hacking. Les deux joueurs évoluent ainsi dans un univers numérique à la fois physique, représenté par des circuits imprimés, et virtuel, à travers des flux de données. Les jetons de pouvoir reprennent quant à eux des éléments du monde réel, comme les VPN ou les pare-feu.",
+              "fontFamily": "Inter",
+              "fontSize": 20,
               "fontWeight": "normal"
             }
           ]
