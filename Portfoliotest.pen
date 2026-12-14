@@ -611,42 +611,6 @@
               "fontWeight": "normal"
             },
             {
-              "type": "rectangle",
-              "id": "pcJtQ",
-              "x": 207,
-              "y": 330,
-              "fill": "#ff0000ff",
-              "width": 362,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "IZoCa",
-              "x": 207,
-              "y": 937,
-              "fill": "#ff0000ff",
-              "width": 362,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "Y6Ied3",
-              "x": 804,
-              "y": 330,
-              "fill": "#ff0000ff",
-              "width": 362,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "TSRs6",
-              "x": 1395,
-              "y": 330,
-              "fill": "#ff0000ff",
-              "width": 362,
-              "height": 362
-            },
-            {
               "type": "text",
               "id": "MrjbD",
               "x": 1395,
@@ -701,6 +665,57 @@
               "fontFamily": "Inter",
               "fontSize": 46,
               "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "aroq2",
+              "x": 207,
+              "y": 392,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/cube/theJournalisteCube.png",
+                "mode": "cover"
+              },
+              "width": 300,
+              "height": 300
+            },
+            {
+              "type": "rectangle",
+              "id": "ayNTj",
+              "x": 801,
+              "y": 392,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/cube/QuadrantCube.png",
+                "mode": "cover"
+              },
+              "width": 300,
+              "height": 300
+            },
+            {
+              "type": "rectangle",
+              "id": "tILY6",
+              "x": 1395,
+              "y": 392,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/cube/SOSCube.png",
+                "mode": "cover"
+              },
+              "width": 300,
+              "height": 300
+            },
+            {
+              "type": "rectangle",
+              "id": "FSu9z",
+              "x": 196,
+              "y": 937,
+              "fill": "#ccccccff",
+              "width": 362,
+              "height": 362
             }
           ]
         },
@@ -1173,7 +1188,7 @@
             {
               "type": "rectangle",
               "id": "lJSRc",
-              "x": 157,
+              "x": 89,
               "y": 1733,
               "fill": {
                 "type": "image",
@@ -1222,51 +1237,6 @@
               "fontFamily": "Inter",
               "fontSize": 55,
               "fontWeight": "normal"
-            },
-            {
-              "type": "rectangle",
-              "id": "sC0P6",
-              "x": 139,
-              "y": 387,
-              "fill": "#ff0000ff",
-              "width": 406,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "sYUEa",
-              "x": 139,
-              "y": 804,
-              "fill": "#ff0000ff",
-              "width": 406,
-              "height": 362
-            },
-            {
-              "type": "rectangle",
-              "id": "icXQ2",
-              "x": 612.3087431693984,
-              "y": 387,
-              "fill": "#ff0000ff",
-              "width": 1168,
-              "height": 779
-            },
-            {
-              "type": "rectangle",
-              "id": "D37bfN",
-              "x": 139,
-              "y": 1335,
-              "fill": "#ff0000ff",
-              "width": 946,
-              "height": 779
-            },
-            {
-              "type": "rectangle",
-              "id": "DWVQP",
-              "x": 1148.4262295081971,
-              "y": 1335,
-              "fill": "#ff0000ff",
-              "width": 632,
-              "height": 779
             },
             {
               "type": "rectangle",
@@ -1348,7 +1318,7 @@
               "y": 160,
               "fill": "#ffffff",
               "textGrowth": "fixed-width-height",
-              "width": 365,
+              "width": 461,
               "height": 169,
               "content": "The journaliste",
               "fontFamily": "Inter",
@@ -1517,6 +1487,217 @@
         },
         {
           "type": "frame",
+          "id": "ryxjc",
+          "x": 8814,
+          "y": -290,
+          "name": "Frame 9",
+          "clip": true,
+          "width": 1920,
+          "height": 3733,
+          "fill": "#090f1aff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "WIjqi",
+              "x": 55,
+              "y": 28,
+              "fill": "#ccccccff",
+              "content": "2D",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 100,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "QSgWK",
+              "x": 55,
+              "y": 177,
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width-height",
+              "width": 365,
+              "height": 169,
+              "content": "Strike Or Sink",
+              "fontFamily": "Inter",
+              "fontSize": 55,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "p5jpH4",
+              "x": 229,
+              "y": 70,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "pXfDS",
+              "x": 506.48636057635576,
+              "y": 70,
+              "fill": "#CCCCCC",
+              "width": 250,
+              "height": 59
+            },
+            {
+              "type": "text",
+              "id": "NNMtA",
+              "x": 274,
+              "y": 82,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 218,
+              "height": 47,
+              "content": "acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "ZtIUn",
+              "x": 572,
+              "y": 82,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 150,
+              "height": 47,
+              "content": "Galerie",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "LKhrf",
+              "x": -3631.6826216975114,
+              "y": -190.01399902663434,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "mode": "cover"
+              },
+              "width": 2390,
+              "height": 1605
+            },
+            {
+              "type": "rectangle",
+              "id": "mvt3J",
+              "x": -3631.6826216975114,
+              "y": -190.01399902663434,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "mode": "cover"
+              },
+              "width": 2560,
+              "height": 2135
+            },
+            {
+              "type": "rectangle",
+              "id": "ollIj",
+              "x": 26,
+              "y": 749,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/boulet%20marine.png",
+                "mode": "cover"
+              },
+              "width": 328,
+              "height": 293
+            },
+            {
+              "type": "rectangle",
+              "id": "Gmt55",
+              "x": 26,
+              "y": 497,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/boulet%20joueur.png",
+                "mode": "cover"
+              },
+              "width": 328,
+              "height": 295
+            },
+            {
+              "type": "rectangle",
+              "id": "hN46u",
+              "x": 397,
+              "y": 497,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/UI%20Carte.png",
+                "mode": "cover"
+              },
+              "width": 589,
+              "height": 399
+            },
+            {
+              "type": "rectangle",
+              "id": "RPJDt",
+              "x": 353,
+              "y": 828,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/UI%20Planche.png",
+                "mode": "cover"
+              },
+              "width": 633,
+              "height": 428
+            },
+            {
+              "type": "rectangle",
+              "id": "w6KXw",
+              "x": 79,
+              "y": 1188,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/bateau%20marine.png",
+                "mode": "cover"
+              },
+              "width": 332,
+              "height": 757
+            },
+            {
+              "type": "rectangle",
+              "id": "xxFDf",
+              "x": 397,
+              "y": 1188,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/bateau%20pirate.png",
+                "mode": "cover"
+              },
+              "width": 367,
+              "height": 757
+            },
+            {
+              "type": "rectangle",
+              "id": "v3faj",
+              "x": 764,
+              "y": 1188,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/bateau%20player.png",
+                "mode": "cover"
+              },
+              "width": 424,
+              "height": 795
+            }
+          ]
+        },
+        {
+          "type": "frame",
           "id": "T5xrvT",
           "x": -5282.697531631699,
           "y": 2637.4123295031586,
@@ -1540,121 +1721,51 @@
             },
             {
               "type": "rectangle",
-              "id": "BBWZF",
-              "x": 1036,
-              "y": 78,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 481
-            },
-            {
-              "type": "rectangle",
-              "id": "g1zyy",
-              "x": 103,
-              "y": 295,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "ThcWK",
-              "x": 103,
-              "y": 897,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "ZPm5L",
-              "x": 1036,
-              "y": 1524,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 841
-            },
-            {
-              "type": "rectangle",
-              "id": "eyfFP",
-              "x": 123,
-              "y": 2486,
-              "fill": "#48ff00ff",
-              "width": 1678,
-              "height": 433
+              "cornerRadius": 73,
+              "id": "qkICc",
+              "x": 892.6975316316993,
+              "y": 79.60378220468237,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
             },
             {
               "type": "text",
-              "id": "he2XM",
-              "x": 1083.2422691505985,
-              "y": 97.54824965616899,
+              "id": "hvU9w",
+              "x": 920.6384553696153,
+              "y": 82.9174234506545,
               "fill": "#000000",
-              "content": "Equipe : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "qbFlX",
-              "x": 123,
-              "y": 319,
-              "fill": "#000000",
-              "content": "Contexte : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "He0qm",
-              "x": 123,
-              "y": 928,
-              "fill": "#000000",
-              "content": "Le jeu : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "HKjKF",
-              "x": 1101,
-              "y": 1567,
-              "fill": "#000000",
-              "content": "texte explicatif",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "bv1Ad",
-              "x": 181,
-              "y": 2518,
-              "fill": "#000000",
-              "content": "piste d'amelioration",
-              "fontFamily": "Inter",
-              "fontSize": 70,
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Projets",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "YAf7S",
-              "x": 1036,
-              "y": 626,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
+              "cornerRadius": 73,
+              "id": "P53vu",
+              "x": 678.6975316316993,
+              "y": 79.58767049684138,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
             },
             {
-              "type": "rectangle",
-              "id": "F8KDF",
-              "x": 123,
-              "y": 1524,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
+              "type": "text",
+              "id": "R6QBJ",
+              "x": 715.23566267359,
+              "y": 82.9013117428135,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
             }
           ]
         },
@@ -1671,124 +1782,6 @@
           "layout": "none",
           "children": [
             {
-              "type": "rectangle",
-              "id": "GKx6l",
-              "x": 1036,
-              "y": 78,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 481
-            },
-            {
-              "type": "rectangle",
-              "id": "LJzVd",
-              "x": 103,
-              "y": 295,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "cOMco",
-              "x": 103,
-              "y": 897,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "Y82bn",
-              "x": 1036,
-              "y": 1524,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 841
-            },
-            {
-              "type": "rectangle",
-              "id": "hheCY",
-              "x": 123,
-              "y": 2486,
-              "fill": "#48ff00ff",
-              "width": 1678,
-              "height": 433
-            },
-            {
-              "type": "text",
-              "id": "Z2d0M",
-              "x": 1083.2422691505985,
-              "y": 97.54824965616899,
-              "fill": "#000000",
-              "content": "Equipe : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "PlJvV",
-              "x": 123,
-              "y": 319,
-              "fill": "#000000",
-              "content": "Contexte : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "PqSMg",
-              "x": 123,
-              "y": 928,
-              "fill": "#000000",
-              "content": "Le jeu : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "O75y9",
-              "x": 1101,
-              "y": 1567,
-              "fill": "#000000",
-              "content": "texte explicatif",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "nSVLC",
-              "x": 181,
-              "y": 2518,
-              "fill": "#000000",
-              "content": "piste d'amelioration",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "rectangle",
-              "id": "wraMp",
-              "x": 1036,
-              "y": 626,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
-            },
-            {
-              "type": "rectangle",
-              "id": "MWfAI",
-              "x": 123,
-              "y": 1524,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
-            },
-            {
               "type": "text",
               "id": "FT0lG",
               "x": 61,
@@ -1797,6 +1790,54 @@
               "content": "Blocktober",
               "fontFamily": "Roboto Mono",
               "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "eu9AO",
+              "x": 730,
+              "y": 84.01611170784145,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
+            },
+            {
+              "type": "text",
+              "id": "tu77m",
+              "x": 757.9409237379159,
+              "y": 87.32975295381311,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Projets",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "v27Cq",
+              "x": 516,
+              "y": 84,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
+            },
+            {
+              "type": "text",
+              "id": "rruI7",
+              "x": 552.5381310418907,
+              "y": 87.31364124597258,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
               "fontWeight": "normal"
             }
           ]
@@ -1814,124 +1855,6 @@
           "layout": "none",
           "children": [
             {
-              "type": "rectangle",
-              "id": "j7jcf",
-              "x": 1036,
-              "y": 78,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 481
-            },
-            {
-              "type": "rectangle",
-              "id": "gYBjg",
-              "x": 103,
-              "y": 295,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "bOMNh",
-              "x": 103,
-              "y": 897,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "WIz9u",
-              "x": 1036,
-              "y": 1524,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 841
-            },
-            {
-              "type": "rectangle",
-              "id": "URPvO",
-              "x": 123,
-              "y": 2486,
-              "fill": "#48ff00ff",
-              "width": 1678,
-              "height": 433
-            },
-            {
-              "type": "text",
-              "id": "mEvny",
-              "x": 1083.2422691505985,
-              "y": 97.54824965616899,
-              "fill": "#000000",
-              "content": "Equipe : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "ztS3w",
-              "x": 123,
-              "y": 319,
-              "fill": "#000000",
-              "content": "Contexte : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "K7eYde",
-              "x": 123,
-              "y": 928,
-              "fill": "#000000",
-              "content": "Le jeu : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "HMnlC",
-              "x": 1101,
-              "y": 1567,
-              "fill": "#000000",
-              "content": "texte explicatif",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "nwK9W",
-              "x": 181,
-              "y": 2518,
-              "fill": "#000000",
-              "content": "piste d'amelioration",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "rectangle",
-              "id": "jj9Vi",
-              "x": 1036,
-              "y": 626,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
-            },
-            {
-              "type": "rectangle",
-              "id": "Q0J87C",
-              "x": 123,
-              "y": 1524,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
-            },
-            {
               "type": "text",
               "id": "P3jFuo",
               "x": 103,
@@ -1940,6 +1863,54 @@
               "content": "9 Lives ago",
               "fontFamily": "Roboto Mono",
               "fontSize": 70,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "k2C6Mg",
+              "x": 822,
+              "y": 58.016111707841446,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
+            },
+            {
+              "type": "text",
+              "id": "AJNos",
+              "x": 849.9409237379159,
+              "y": 61.32975295381311,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Projets",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 73,
+              "id": "S0C2CL",
+              "x": 608,
+              "y": 58,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
+            },
+            {
+              "type": "text",
+              "id": "eXTNz",
+              "x": 644.5381310418907,
+              "y": 61.313641245972576,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
               "fontWeight": "normal"
             }
           ]
@@ -1962,128 +1933,58 @@
               "x": 62,
               "y": 58,
               "fill": "#bfbfbfff",
-              "content": "quadrant",
+              "content": "Quadrant",
               "fontFamily": "Roboto Mono",
               "fontSize": 70,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "u2gW1a",
-              "x": 1036,
-              "y": 78,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 481
-            },
-            {
-              "type": "rectangle",
-              "id": "V7RlG",
-              "x": 103,
-              "y": 295,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "TyqET",
-              "x": 103,
-              "y": 897,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 570
-            },
-            {
-              "type": "rectangle",
-              "id": "XCRoH",
-              "x": 1036,
-              "y": 1524,
-              "fill": "#48ff00ff",
-              "width": 830,
-              "height": 841
-            },
-            {
-              "type": "rectangle",
-              "id": "zwWrK",
-              "x": 123,
-              "y": 2486,
-              "fill": "#48ff00ff",
-              "width": 1678,
-              "height": 433
+              "cornerRadius": 73,
+              "id": "nhFDF",
+              "x": 641,
+              "y": 84.01611170784099,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
             },
             {
               "type": "text",
-              "id": "lM2QY",
-              "x": 1083.2422691505985,
-              "y": 97.54824965616899,
+              "id": "mt50y",
+              "x": 668.9409237379159,
+              "y": 87.32975295381311,
               "fill": "#000000",
-              "content": "Equipe : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "Jgecs",
-              "x": 123,
-              "y": 319,
-              "fill": "#000000",
-              "content": "Contexte : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "OZmZl",
-              "x": 123,
-              "y": 928,
-              "fill": "#000000",
-              "content": "Le jeu : ",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "nVw9K",
-              "x": 1101,
-              "y": 1567,
-              "fill": "#000000",
-              "content": "texte explicatif",
-              "fontFamily": "Inter",
-              "fontSize": 70,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "akFGp",
-              "x": 181,
-              "y": 2518,
-              "fill": "#000000",
-              "content": "piste d'amelioration",
-              "fontFamily": "Inter",
-              "fontSize": 70,
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Projets",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
               "fontWeight": "normal"
             },
             {
               "type": "rectangle",
-              "id": "DfcNk",
-              "x": 1036,
-              "y": 626,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
+              "cornerRadius": 73,
+              "id": "BN7Vf",
+              "x": 427,
+              "y": 84,
+              "fill": "#CCCCCC",
+              "width": 193,
+              "height": 47
             },
             {
-              "type": "rectangle",
-              "id": "fKEtv",
-              "x": 123,
-              "y": 1524,
-              "fill": "#ff0000ff",
-              "width": 830,
-              "height": 841
+              "type": "text",
+              "id": "v55fGi",
+              "x": 463.53813104189067,
+              "y": 87.31364124597212,
+              "fill": "#000000",
+              "textGrowth": "fixed-width-height",
+              "width": 156,
+              "height": 34,
+              "content": "Acceuil",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 30,
+              "fontWeight": "normal"
             }
           ]
         },
