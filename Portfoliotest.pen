@@ -370,16 +370,6 @@
             },
             {
               "type": "rectangle",
-              "id": "ztIjX",
-              "x": 1958.6064717561803,
-              "y": -31,
-              "rotation": -46.454990480621035,
-              "fill": "#ff0000ff",
-              "width": 1176,
-              "height": 2062
-            },
-            {
-              "type": "rectangle",
               "cornerRadius": 73,
               "id": "M6aKv7",
               "x": 378,
@@ -1482,6 +1472,15 @@
               },
               "width": 898,
               "height": 1269
+            },
+            {
+              "type": "rectangle",
+              "id": "CsOUQ",
+              "x": 1593,
+              "y": 2361,
+              "fill": "#CCCCCC",
+              "width": 158,
+              "height": 36
             }
           ]
         },
@@ -1493,7 +1492,7 @@
           "name": "Frame 9",
           "clip": true,
           "width": 1920,
-          "height": 3733,
+          "height": 2730,
           "fill": "#090f1aff",
           "layout": "none",
           "children": [
@@ -1599,8 +1598,8 @@
             {
               "type": "rectangle",
               "id": "ollIj",
-              "x": 26,
-              "y": 749,
+              "x": 25,
+              "y": 949,
               "fill": {
                 "type": "image",
                 "enabled": true,
@@ -1613,8 +1612,8 @@
             {
               "type": "rectangle",
               "id": "Gmt55",
-              "x": 26,
-              "y": 497,
+              "x": 25,
+              "y": 697,
               "fill": {
                 "type": "image",
                 "enabled": true,
@@ -1627,7 +1626,7 @@
             {
               "type": "rectangle",
               "id": "hN46u",
-              "x": 397,
+              "x": 353,
               "y": 497,
               "fill": {
                 "type": "image",
@@ -1693,6 +1692,125 @@
               },
               "width": 424,
               "height": 795
+            },
+            {
+              "type": "rectangle",
+              "id": "x13y4",
+              "x": 1171,
+              "y": 1567,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/caisse%20boulet.png",
+                "mode": "cover"
+              },
+              "width": 712,
+              "height": 439
+            },
+            {
+              "type": "rectangle",
+              "id": "u7WkyG",
+              "x": -41,
+              "y": 2006,
+              "name": "cannon joueur",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/cannon%20joueur.png",
+                "mode": "cover"
+              },
+              "width": 419,
+              "height": 252
+            },
+            {
+              "type": "rectangle",
+              "id": "wQryo",
+              "x": 169,
+              "y": 2035,
+              "name": "cannon marine",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/cannon%20marine.png",
+                "mode": "cover"
+              },
+              "width": 514,
+              "height": 252
+            },
+            {
+              "type": "rectangle",
+              "id": "j71Yt",
+              "x": 491,
+              "y": 2006,
+              "name": "cannon pirate",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/cannon%20pirate.png",
+                "mode": "cover"
+              },
+              "width": 384,
+              "height": 252
+            },
+            {
+              "type": "rectangle",
+              "id": "c6qKRm",
+              "x": 875,
+              "y": 1906,
+              "name": "tonneau enemie",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/tonneau%20enemie.png",
+                "mode": "cover"
+              },
+              "width": 437,
+              "height": 510
+            },
+            {
+              "type": "rectangle",
+              "id": "q3IRv",
+              "x": 1136,
+              "y": 1232,
+              "name": "tonneau explosif joueur",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/tonneau%20explosif%20joueur.png",
+                "mode": "cover"
+              },
+              "width": 747,
+              "height": 412
+            },
+            {
+              "type": "rectangle",
+              "id": "Jjjzj",
+              "x": 1226.374068727242,
+              "y": 2009.0117841675237,
+              "name": "tonneau vie",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/tonneau%20vie.png",
+                "mode": "cover"
+              },
+              "width": 722,
+              "height": 402
+            },
+            {
+              "type": "rectangle",
+              "id": "LNhoa",
+              "x": 764,
+              "y": 340,
+              "name": "ils triple 2",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/strike%20or%20sink/ils%20triple%202.png",
+                "mode": "cover"
+              },
+              "width": 1273,
+              "height": 1075
             }
           ]
         },
